@@ -1,0 +1,124 @@
+{
+  "games": 2000,
+  "seeds": 40,
+  "common_valid_seeds": 36,
+  "models": {
+    "DiversePPO": {
+      "score_rate": 0.5875,
+      "common_valid_score_rate": 0.5833333333333334,
+      "timeouts": 0,
+      "illegal": 0,
+      "tampered": 0,
+      "by_opponent": {
+        "PPO": 0.6375,
+        "ResponsePPO": 0.2125,
+        "HeldoutPpoLeague": 0.325,
+        "Search0p1": 0.7625,
+        "TradeBuilding": 1.0
+      }
+    },
+    "RolePUCT": {
+      "score_rate": 0.82,
+      "common_valid_score_rate": 0.8194444444444444,
+      "timeouts": 0,
+      "illegal": 0,
+      "tampered": 0,
+      "by_opponent": {
+        "PPO": 0.9625,
+        "ResponsePPO": 0.475,
+        "HeldoutPpoLeague": 0.7375,
+        "Search0p1": 0.9375,
+        "TradeBuilding": 0.9875
+      },
+      "vs_diverse_ppo_on_common_seeds": {
+        "baseline": "DiversePPO",
+        "contender": "RolePUCT",
+        "gain": 0.23611111111111116,
+        "paired_ci95": [
+          0.18055555555555555,
+          0.2916666666666667
+        ],
+        "selected": "RolePUCT"
+      }
+    },
+    "OpeningSplit": {
+      "score_rate": 0.875,
+      "common_valid_score_rate": 0.8694444444444445,
+      "timeouts": 1,
+      "illegal": 0,
+      "tampered": 0,
+      "by_opponent": {
+        "PPO": 0.9875,
+        "ResponsePPO": 0.65,
+        "HeldoutPpoLeague": 0.8125,
+        "Search0p1": 0.925,
+        "TradeBuilding": 1.0
+      },
+      "vs_diverse_ppo_on_common_seeds": {
+        "baseline": "DiversePPO",
+        "contender": "OpeningSplit",
+        "gain": 0.28611111111111115,
+        "paired_ci95": [
+          0.2333333333333334,
+          0.3361111111111112
+        ],
+        "selected": "OpeningSplit"
+      }
+    },
+    "FullSplit": {
+      "score_rate": 0.8575,
+      "common_valid_score_rate": 0.8583333333333333,
+      "timeouts": 0,
+      "illegal": 0,
+      "tampered": 0,
+      "by_opponent": {
+        "PPO": 0.9,
+        "ResponsePPO": 0.6625,
+        "HeldoutPpoLeague": 0.7875,
+        "Search0p1": 0.9375,
+        "TradeBuilding": 1.0
+      },
+      "vs_diverse_ppo_on_common_seeds": {
+        "baseline": "DiversePPO",
+        "contender": "FullSplit",
+        "gain": 0.275,
+        "paired_ci95": [
+          0.2138888888888889,
+          0.3361111111111111
+        ],
+        "selected": "FullSplit"
+      }
+    },
+    "Final": {
+      "score_rate": 0.9325,
+      "common_valid_score_rate": 0.9277777777777778,
+      "timeouts": 0,
+      "illegal": 0,
+      "tampered": 0,
+      "by_opponent": {
+        "PPO": 0.9875,
+        "ResponsePPO": 0.7625,
+        "HeldoutPpoLeague": 0.925,
+        "Search0p1": 0.9875,
+        "TradeBuilding": 1.0
+      },
+      "vs_diverse_ppo_on_common_seeds": {
+        "baseline": "DiversePPO",
+        "contender": "Final",
+        "gain": 0.34444444444444444,
+        "paired_ci95": [
+          0.2916666666666667,
+          0.4
+        ],
+        "selected": "Final"
+      }
+    }
+  },
+  "sources": {
+    "DiversePPO": "submission_ladder1\\201112_이상협.zip",
+    "RolePUCT": "submission_ladder2\\201112_이상협.zip",
+    "FullSplit": "submission_brainaccel\\201112_이상협.zip",
+    "Final": "submission_final_013\\201112_이상협.zip",
+    "OpeningSplit": "results\\opening_split_a20\\update_010\\opening.pt"
+  }
+}

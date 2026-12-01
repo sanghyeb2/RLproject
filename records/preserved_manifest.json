@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "package": "final_models\\01_DiversePPO.zip",
+      "source": "submission_ladder1\\201112_이상협.zip",
+      "sha256": "41128db5a4b126616f8f9ffcf2b1d91af3f3f633915bb8cadf29dd80fc1316ad"
+    },
+    {
+      "package": "final_models\\02_RolePUCT.zip",
+      "source": "submission_ladder2\\201112_이상협.zip",
+      "sha256": "fdb7a0160c86fd8f64a779c672aa9bcd89425f0702417d9e0318de4bec1d7bb8"
+    },
+    {
+      "package": "final_models\\03_OpeningSplit.zip",
+      "source": [
+        "results\\opening_split_a20\\update_010\\opening.pt",
+        "results\\ladder2_puct_opponent_ab\\A\\update_020\\student.pt"
+      ],
+      "sha256": "4ced2b4929ac900b99fb1f90f341d163a01cd569aba6afce9c27ecb7d503ae4a"
+    },
+    {
+      "package": "final_models\\04_FullSplit.zip",
+      "source": "submission_brainaccel\\201112_이상협.zip",
+      "sha256": "85020dc573035fecd8665f78bffd221f0404dd435fbb781b3adc16ff54e2cf26"
+    },
+    {
+      "package": "final_models\\05_Final.zip",
+      "source": "submission_final_013\\201112_이상협.zip",
+      "sha256": "565ffb1d6d7141ffa2f14abe05985b8630288e309e72292d18659fbd65f85c85"
+    }
+  ],
+  "reports": [
+    "reports\\presentation.pdf",
+    "reports\\split_presentation.pptx",
+    "reports\\submission_report_presentation.pdf",
+    "reports\\submission_report_writeup.pdf",
+    "reports\\writeup.docx",
+    "reports\\writeup.pdf",
+    "reports\\writeup_revised.docx",
+    "reports\\푸에르토리코_split_최종발표_대본.docx",
+    "reports\\푸에르토리코_강화학습_에이전트_개발_과정_이상협.docx"
+  ]
+}

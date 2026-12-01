@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01",
+  "model_packages": 5,
+  "reports_and_presentations": 9,
+  "model_sha256": "all matched",
+  "archive_crc": "all passed",
+  "remaining_top_level": [
+    ".git",
+    ".gitattributes",
+    ".gitignore",
+    "LICENSE",
+    "final_models",
+    "records",
+    "reports"
+  ],
+  "cleanup_complete": true
+}

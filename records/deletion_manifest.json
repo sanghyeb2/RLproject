@@ -1,0 +1,118 @@
+[
+  {
+    "Name": ".github",
+    "PSIsContainer": true
+  },
+  {
+    "Name": ".venv",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "agents",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "docs",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "examples",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "leaderboard",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "puerto_rico",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "puerto_rico_ai_competition.egg-info",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "results",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "submission_brainaccel",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "submission_final_013",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "submission_ladder1",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "submission_ladder2",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "submission_ladder3",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "submission_report",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "submission_template",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "submissions",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "tests",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "tools",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "tournament",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "training",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "verification",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "webui",
+    "PSIsContainer": true
+  },
+  {
+    "Name": "CHANGES.md",
+    "PSIsContainer": false
+  },
+  {
+    "Name": "conftest.py",
+    "PSIsContainer": false
+  },
+  {
+    "Name": "PuertoRico_RL_Adaptive_MCTS_Codex_Handoff.md",
+    "PSIsContainer": false
+  },
+  {
+    "Name": "pyproject.toml",
+    "PSIsContainer": false
+  },
+  {
+    "Name": "README.md",
+    "PSIsContainer": false
+  },
+  {
+    "Name": "requirements.txt",
+    "PSIsContainer": false
+  }
+]
